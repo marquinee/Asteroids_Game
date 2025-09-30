@@ -1,0 +1,9 @@
+width = 800
+height = 600
+asteroid_count = 5
+rocket_lifetime = 50
+ship_speed = 5
+ship_rotation_speed = 5
+asteroid_speed = 3
+rocket_speed = 10
+braking = 0.5
